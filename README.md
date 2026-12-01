@@ -28,6 +28,21 @@ Merged into Checkmk and public on GitHub:
 - **Usage data for Cloud trials.** [Session statistics](https://github.com/Checkmk/checkmk/commit/023ee55e7cb1f1a9ffcde311864a08d07b769ce1)
   and [trial users counted by email domain](https://github.com/Checkmk/checkmk/commit/724c9a59a367c758bb30f436f2c345cca8b6d9be).
 
+## Master's thesis: LLM test refinement in Pynguin
+
+[Pynguin](https://github.com/se2p/pynguin) generates unit tests for Python automatically. For my
+thesis I added a pipeline that refines its generated tests with an LLM, merged into Pynguin's main
+branch:
+
+- [the LLM refinement pipeline](https://github.com/se2p/pynguin/commit/3b0f1f22af965016c000dd74ef07ef5c45d66414),
+  with [coverage and mutation analysis](https://github.com/se2p/pynguin/commit/a26ebdb12cade26806c618e74689337f307ebce7)
+  of the refined tests,
+- an [LLM judge that rates test readability](https://github.com/se2p/pynguin/commit/99ff51dc34b04e08aae02fa7e87a0ab6c3e9af88),
+- [mutation-based assertion filtering](https://github.com/se2p/pynguin/commit/b69979cc63715298ac379b3be0dcd62349957a42)
+  with its [metrics exported for evaluation](https://github.com/se2p/pynguin/commit/56d3a6427e20bf6f8cabc13c46d47927934408e0),
+- [tests for rate limits and API errors](https://github.com/se2p/pynguin/commit/88ad5dd6c1372d0c0c2753472df11d73adc34398)
+  in the LLM client.
+
 ## Projects
 
 - [Web3](https://github.com/AhmedHedi0/Web3): Spring Boot / PostgreSQL REST API with a React
