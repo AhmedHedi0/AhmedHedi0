@@ -5,6 +5,11 @@ Backend engineer in Passau, Germany. For the past year I have built production P
 a crash-reporting library and CLI, FastAPI endpoints behind mTLS, and asyncio daemons that run at
 customer sites. M.Sc. Computer Science, Universität Passau (thesis submitted).
 
+I develop with Claude Code daily. My
+[review gate](https://github.com/AhmedHedi0/claude-code-review-gate) makes the agent check each
+change against rules I wrote from AI-generated code I had to rewrite, and has a sub-agent read the
+diff cold, before I ask a human for review.
+
 ## Selected production work
 
 Merged into Checkmk and public on GitHub:
